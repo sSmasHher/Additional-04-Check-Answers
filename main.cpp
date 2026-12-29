@@ -10,7 +10,7 @@ int main() {
   area = sqrt(half * (half - firstSide) *
       (half - secondSide) * (half - thirdSide));
   cout << fixed << setprecision(6)
-      << 2 * area / firstSide << " "
+      << area / firstSide << " "
       << 2 * area / secondSide << " "
       << 2 * area / thirdSide << endl;
 }
